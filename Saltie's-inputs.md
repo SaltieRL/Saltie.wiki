@@ -1,3 +1,7 @@
+Related files:
+[Feature Creator](https://github.com/RLBots/Saltie/blob/master/modelHelpers/feature_creator.py)
+[Input Formatter](https://github.com/RLBots/Saltie/blob/master/conversions/input_formatter.py)
+
 In order to improve performance, we do not only use all the values the game_tick_packet gives us, but we also generate some other inputs which can give the bot an advantage. Below is at first the all the info of the game_tick_packet with their corresponding index in the array, and beneath that there are the extra features we added.
 
 Game values: (self refers to the bot, sorted by index in array, can also be found at input_formatter.py)
