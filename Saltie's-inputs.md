@@ -41,8 +41,9 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 37. game_tick_packet.gameball.Acceleration.X
 38. game_tick_packet.gameball.Acceleration.Y
 39. game_tick_packet.gameball.Acceleration.Z
-***
+
 There are now 5 times 17 values, only writing them out once. You got 2 times teammates (lowest indexed first) and then 3 opponents (again from low to high index). If it is a 1v1 or 2v2 match, all values for that car get a value of 0
+
 40. game_tick_packet.gamecars[index].Location.X
 41. game_tick_packet.gamecars[index].Location.Y
 42. game_tick_packet.gamecars[index].Location.Z
@@ -61,8 +62,9 @@ There are now 5 times 17 values, only writing them out once. You got 2 times tea
 55. game_tick_packet.gamecars[index].Team
 56. game_tick_packet.gamecars[index].Boost
 ...
-***
+
 From here the list is filled with information about the boost pads (bActive and Timer), only writing it out once
+
 125. game_tick_packet.gameBoosts[i].bActive
 126. game_tick_packet.gameBoosts[i].Timer
 
