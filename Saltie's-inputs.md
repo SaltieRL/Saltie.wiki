@@ -69,4 +69,7 @@ From here the list is filled with information about the boost pads (bActive and 
 126. game_tick_packet.gameBoosts[i].bActive
 126. game_tick_packet.gameBoosts[i].Timer
 
+
+From here is a list of features that are not stored in replays but are instead calculated on the fly
+in the model they are appended to the end of the list but are returned as a separate array so indexes are restarting
 W.I.P. Still got to add the extra values.
