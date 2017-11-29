@@ -9,6 +9,7 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 5. game_tick_packet.gamecars[self.index].Score.Saves
 6. game_tick_packet.gamecars[self.index].Score.Shots
 7. game_tick_packet.gamecars[self.index].Score.Demolitions
+8. FrameScoreDifference: the change in score from the last frame to current one.  -1 if enemy scores, 1 if your team scores, 0 otherwise
 8. game_tick_packet.gamecars[self.index].Location.X
 9. game_tick_packet.gamecars[self.index].Location.Y
 10. game_tick_packet.gamecars[self.index].Location.Z
@@ -44,7 +45,7 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 
 There are now 5 times 17 values, only writing them out once. You got 2 times teammates (lowest indexed first) and then 3 opponents (again from low to high index). If it is a 1v1 or 2v2 match, all values for that car get a value of 0
 
-40. game_tick_packet.gamecars[index].Location.X
+41. game_tick_packet.gamecars[index].Location.X
 41. game_tick_packet.gamecars[index].Location.Y
 42. game_tick_packet.gamecars[index].Location.Z
 43. float(game_tick_packet.gamecars[index].Rotation.Pitch)
@@ -65,7 +66,7 @@ There are now 5 times 17 values, only writing them out once. You got 2 times tea
 
 From here the list is filled with information about the boost pads (bActive and Timer), only writing it out once
 
-125. game_tick_packet.gameBoosts[i].bActive
+126. game_tick_packet.gameBoosts[i].bActive
 126. game_tick_packet.gameBoosts[i].Timer
 
 W.I.P. Still got to add the extra values.
