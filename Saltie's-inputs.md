@@ -32,6 +32,7 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 22. game_tick_packet.gamecars[self.index].bDoubleJumped
 23. game_tick_packet.gamecars[self.index].Team
 24. game_tick_packet.gamecars[self.index].Boost
+24. a 1 or a 0 if this car last touched the ball
 25. game_tick_packet.gameball.Location.X
 26. game_tick_packet.gameball.Location.Y
 27. game_tick_packet.gameball.Location.Z
@@ -47,6 +48,12 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 37. game_tick_packet.gameball.Acceleration.X
 38. game_tick_packet.gameball.Acceleration.Y
 39. game_tick_packet.gameball.Acceleration.Z
+34. game_tick_packet.gameball.LatestTouch.sHitLocation.X
+35. game_tick_packet.gameball.LatestTouch.sHitLocation.Y
+36. game_tick_packet.gameball.LatestTouch.sHitLocation.Z
+37. game_tick_packet.gameball.LatestTouch.sHitNormal.X
+38. game_tick_packet.gameball.LatestTouch.sHitNormal.Y
+39. game_tick_packet.gameball.LatestTouch.sHitNormal.Z
 
 There are now 5 times 17 values, only writing them out once. You got 2 times teammates (lowest indexed first) and then 3 opponents (again from low to high index). If it is a 1v1 or 2v2 match, all values for that car get a value of 0
 
