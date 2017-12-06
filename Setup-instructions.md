@@ -36,6 +36,9 @@ If you have a NVIDIA GPU you will need:
 
 - [CUDA 8 for Windows 10](https://developer.nvidia.com/cuda-80-ga2-download-archive)
 
+Note: CuDNN 7+ does not currently work
+Node: CUDA 9+ does not currently work
+
 After installing both, execute this in CMD:
 `pip install tensorflow-gpu`
 ### Install Requests
