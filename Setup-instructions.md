@@ -13,27 +13,38 @@ Here are the steps, they are better explained beneath this summation
 8. Run runner.py
 9. Don't turn your pc off ;)
 
-### Download Python
+## Download Python
 Please make sure to download python 3. Download links can be found here: 
 [Windows](https://www.python.org/downloads/windows/)
 
-### Get in the command promt and install Tensorflow + Requests
-To get in command promt:
-Type cmd in the search bar of windows and execute it (you might need to execute as administrator)
+## Install Tensorflow + Requests
+To get in command prompt:
+Type `cmd` in the search bar of Windows and execute it (you might need to execute as administrator).
 
-Install Tensorflow:
-if you got a nVidia GPU, execute this in cmd:
-`pip install tensorflow-gpu`
-If you don't own a nVidia gpu, you can download the cpu version through
+### Installing Tensorflow
+
+#### Install Tensorflow CPU version
+If you don't own a NVIDIA GPU, you can download the cpu version through:
 `pip install tensorflow`
+
+#### Install Tensorflow GPU version
+_Using a GPU is not necessary for this project. Everything can be run on the CPU as it is not training the bot while playing._
+
+If you have a NVIDIA GPU you will need:
+
+- [CuDNN 6 for Windows 10](https://developer.nvidia.com/compute/machine-learning/cudnn/secure/v6/prod/8.0_20170307/cudnn-8.0-windows10-x64-v6.0-zip)
+
+- [CUDA 8 for Windows 10](https://developer.nvidia.com/cuda-80-ga2-download-archive)
+
+After installing both, execute this in CMD:
+`pip install tensorflow-gpu`
+### Install Requests
 
 Install requests:
 `pip install requests`
 
-### Pull the master repo
+## Pull the master repo
 Should be self-explanatory, if not, just [click here](https://github.com/RLBots/Saltie), press the green button over there, download the zip and extract it.
 
-### Download the config.py
-This file is needed to upload everything to the server, you can download it at the #replays channel in the discord server (Link)
-
-W.I.P sorry for not finishing this yet
+## Download the config.py
+This file is needed to upload everything to the server, you can download it at the #replays channel in the [Discord server](https://discord.gg/aCHWD3E).
