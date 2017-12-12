@@ -10,8 +10,9 @@ Here are the steps, they are better explained beneath this summation
 5. Run Rocket League
 6. Run RLBot_Injector.exe
 7. Get to team selection of an unlimited match
-8. Run runner.py
-9. Don't turn your pc off ;)
+8. Edit rlbot.cfg and add your username so you get credit for uploading!
+9. Run runner.py
+10. Don't turn your pc off ;)
 
 ## Download Python
 Please make sure to download python 3. Download links can be found here: 
