@@ -2,9 +2,7 @@ To get this bot better we need your help! You can collect data yourself by follo
 
 Here are the steps, they are better explained beneath this summation
 1. Download python
-2.1 Get in the command prompt
-2.2 Download tensorflow
-2.3 Download requests
+2. Get in the command prompt, Download tensorflow, Download requests
 3. Pull the master repo
 4. Download config.py from the #replays channel on the discord
 5. Run Rocket League
