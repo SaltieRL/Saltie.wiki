@@ -63,3 +63,11 @@ Open up Rocket League and go to the team selection for an unlimited exhibition m
 Open up CMD and **make sure to `cd` into the directory with `runner.py`**. If you want to run a CMD prompt in the folder, hold shift and right click in Saltie's directory and click "Open command prompt here". This will automatically open up a command prompt in the correct folder.
 
 Then, run `python runner.py` and it should automatically run the bot and upload data to our servers. Thanks for contributing! Check out the leaderboard and see how you stack up.
+
+
+### Optional
+For streamers of the bot to get the fancy graphs you must install pyqtgraph
+
+`pip3 install pyqtgraph`
+
+`pip3 install PyQt5`
