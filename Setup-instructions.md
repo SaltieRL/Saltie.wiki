@@ -71,3 +71,5 @@ For streamers of the bot to get the fancy graphs you must install pyqtgraph
 `pip3 install pyqtgraph`
 
 `pip3 install PyQt5`
+
+Run the fancy graph in a separate window by running 'python live_graph.py' from the livedata directory. This can be run before or after runner.py.
