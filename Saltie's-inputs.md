@@ -79,7 +79,7 @@ There are now 5 times 17 values, only writing them out once. You got 2 times tea
 
 From here the list is filled with information about the boost pads (bActive and Timer), only writing it out once
 
-132. game_tick_packet.gameBoosts[i].bActive
+139. game_tick_packet.gameBoosts[i].bActive
 126. game_tick_packet.gameBoosts[i].Timer
 
 
