@@ -74,6 +74,7 @@ There are now 5 times 17 values, only writing them out once. You got 2 times tea
 54. game_tick_packet.gamecars[index].bDoubleJumped
 55. game_tick_packet.gamecars[index].Team
 56. game_tick_packet.gamecars[index].Boost
+56. a 1 or a 0 if this car last touched the ball
 ...
 
 From here the list is filled with information about the boost pads (bActive and Timer), only writing it out once
