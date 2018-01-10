@@ -27,6 +27,8 @@ Game values: (self refers to the bot, sorted by index in array, can also be foun
 17. game_tick_packet.gamecars[self.index].AngularVelocity.X
 18. game_tick_packet.gamecars[self.index].AngularVelocity.Y
 19. game_tick_packet.gamecars[self.index].AngularVelocity.Z
+20. game_tick_packet.gamecars[self.index].bOnGround
+20. game_tick_packet.gamecars[self.index].bSuperSOnic
 20. game_tick_packet.gamecars[self.index].bDemolished
 21. game_tick_packet.gamecars[self.index].bJumped
 22. game_tick_packet.gamecars[self.index].bDoubleJumped
