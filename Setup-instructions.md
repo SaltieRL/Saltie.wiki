@@ -64,6 +64,7 @@ Then, run `python runner.py` and it should automatically run the bot and upload 
 
 
 ### Optional
+#### Streamers
 For streamers of the bot to get the fancy graphs you must install pyqtgraph
 
 `pip3 install pyqtgraph`
@@ -71,3 +72,8 @@ For streamers of the bot to get the fancy graphs you must install pyqtgraph
 `pip3 install PyQt5`
 
 Run the fancy graph in a separate window by running 'python live_graph.py' from the livedata directory. This can be run before or after runner.py.
+
+#### Trainers
+If you would like to train your own bot you will need to install tqdm for timing info
+
+`pip3 install tqdm`
