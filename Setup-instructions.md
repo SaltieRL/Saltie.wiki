@@ -29,7 +29,7 @@ If you don't own a NVIDIA GPU, you can download the cpu version through:
 #### Install Tensorflow GPU version
 _Using a GPU is not necessary for this project. Everything can be run on the CPU as it is not training the bot while playing._
 
-If you have a NVIDIA GPU you will need:
+If you have a NVIDIA GPU and you have a tensorflow version <1.5 you will need:
 
 - [CuDNN 6 for Windows 10](https://developer.nvidia.com/compute/machine-learning/cudnn/secure/v6/prod/8.0_20170307/cudnn-8.0-windows10-x64-v6.0-zip)
 
@@ -38,6 +38,10 @@ If you have a NVIDIA GPU you will need:
 Note: CuDNN 7+ does not currently work
 
 Note: CUDA 9+ does not currently work
+
+If you have Tensorflow 1.5 You can use:
+CuDNN 7
+CUDA 9
 
 After installing both, execute this in CMD:
 `pip install tensorflow-gpu`
@@ -77,3 +81,5 @@ Run the fancy graph in a separate window by running 'python live_graph.py' from 
 If you would like to train your own bot you will need to install tqdm for timing info
 
 `pip3 install tqdm`
+
+You will also need tensorflow version 1.5
