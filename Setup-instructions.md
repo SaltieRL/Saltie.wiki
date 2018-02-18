@@ -83,3 +83,5 @@ If you would like to train your own bot you will need to install tqdm for timing
 `pip3 install tqdm`
 
 You will also need tensorflow version 1.5
+
+Most everyone is using an IDE and starting the project at the root level.  The trainers are not at the root level so an IDE is suggested to make it easier to run the trainers.  If you run them and get an import error saying 'bot_code' does not exist an alternative option is to add the entire saltie directory to the python path.
