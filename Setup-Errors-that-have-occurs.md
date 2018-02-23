@@ -1,6 +1,6 @@
 ## Numpy not found:
 ### Error:
-```E:\RLBOT\Saltie-master>runner.py
+`E:\RLBOT\Saltie-master>runner.py
 Traceback (most recent call last):
   File "E:\RLBOT\Saltie-master\runner.py", line 13, in <module>
     import bot_manager
