@@ -22,6 +22,7 @@ Type `cmd` in the search bar of Windows and execute it (you might need to execut
 
 ### Installing Tensorflow
 Here are detailed instructions for installing tensorflow on windows
+
 [Tensorflow setup For Windows](https://www.tensorflow.org/install/install_windows)
 
 #### Install Tensorflow CPU version
