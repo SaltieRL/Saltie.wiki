@@ -10,7 +10,7 @@ Traceback (most recent call last):
 ImportError: No module named numpy
 ```
 
-## Solution
+### Solution
 May be running it through a different python instance:
 
 `c:\Python36-32\python.exe E:\RLBOT\Saltie-master\runner.py`
