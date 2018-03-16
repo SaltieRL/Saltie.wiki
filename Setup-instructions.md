@@ -56,9 +56,6 @@ Install requests:
 ## Pull the master repo
 Should be self-explanatory, if not, just [click here](https://github.com/RLBots/Saltie), press the green button over there, download the zip and extract it.
 
-## Download the config.py
-This file is needed to upload everything to the server, you can download it at the #replays channel in the [Discord server](https://discord.gg/aCHWD3E). Place it in the same folder as `RLBot.dll` and `saltie.py`.
-
 ## Open up Rocket League 
 
 Open up Rocket League and go to the team selection for an unlimited exhibition match. Then, run `RLBot_Injector.exe` and wait until it says `Activated`. It should be instantaneous.
