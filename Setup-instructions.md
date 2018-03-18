@@ -60,6 +60,10 @@ Should be self-explanatory, if not, just [click here](https://github.com/RLBots/
 
 Open up Rocket League and go to the team selection for an unlimited exhibition match. Then, run `RLBot_Injector.exe` and wait until it says `Activated`. It should be instantaneous.
 
+## CHange your username
+
+In rlbot.cfg there is a spot to set a username this is optional but it will show up as you who uploaded the games instead of unknown
+
 ## Run the bot
 
 Open up CMD and **make sure to `cd` into the directory with `runner.py`**. If you want to run a CMD prompt in the folder, hold shift and right click in Saltie's directory and click "Open command prompt here". This will automatically open up a command prompt in the correct folder.
