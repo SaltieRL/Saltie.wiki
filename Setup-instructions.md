@@ -60,9 +60,9 @@ Should be self-explanatory, if not, just [click here](https://github.com/RLBots/
 
 Open up Rocket League and go to the team selection for an unlimited exhibition match. Then, run `RLBot_Injector.exe` and wait until it says `Activated`. It should be instantaneous.
 
-## CHange your username
+## Change your username
 
-In rlbot.cfg there is a spot to set a username this is optional but it will show up as you who uploaded the games instead of unknown
+In `rlbot.cfg` there is a spot to set a username. This is optional but it will your username instead of unknown on the leaderboard.
 
 ## Run the bot
 
