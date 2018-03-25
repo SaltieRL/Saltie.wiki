@@ -91,3 +91,9 @@ in the model they are appended to the end of the list but are returned as a sepa
 0. The difference in radians along the horizontal plane between the direction the car is facing and the ball.  This number should be between -π and π
 1. The distance from the player car to the ball
 W.I.P. Still got to add the extra values.
+
+
+If you are looking at replays it has one array with the above in it
+Then a second array with the output in it
+These 2 together make a single frame
+The output array has the controls given in the exact same format as they are outputted by `get_bot_output`
