@@ -1,27 +1,27 @@
 ### Home 
 
-* [Home](https://github.com/SaltieRL/Saltie/wiki/Home)
-* [Setup](https://github.com/SaltieRL/Saltie/wiki/Setup)
-* [FAQ](https://github.com/SaltieRL/Saltie/wiki/FAQ)
+* [Home](../Home)
+* [Setup](../Setup)
+* [FAQ](../FAQ)
 
 ### Core Ideas
 
-* [Diagram](https://github.com/inXS212/Saltie/wiki/Core_Diagram)
-* [Inputs](https://github.com/SaltieRL/Saltie/wiki/Core_Inputs)
+* [Diagram](../Core_Diagram)
+* [Inputs](../Core_Inputs)
 * ...
 
 ### Documentation by Folders
 
-* [Conversions folder](https://github.com/SaltieRL/Saltie/wiki/Doc_Conversions)
-* [Livedata](https://github.com/SaltieRL/Saltie/wiki/Doc_Livedata)
-* [ModelHelpers folder](https://github.com/SaltieRL/Saltie/wiki/Doc_ModelHelpers)
-* [Model folder](https://github.com/SaltieRL/Saltie/wiki/Doc_Model)
-* [Trainer folder](https://github.com/SaltieRL/Saltie/wiki/Doc_Trainer)
-* [saltie.py](https://github.com/SaltieRL/Saltie/wiki/Doc_saltie)
+* [Conversions folder](../Doc_Conversions)
+* [Livedata](../Doc_Livedata)
+* [ModelHelpers folder](../Doc_ModelHelpers)
+* [Model folder](../Doc_Model)
+* [Trainer folder](../Doc_Trainer)
+* [saltie.py](../Doc_saltie)
 
 ### Links
 
-* [RLBot](https://github.com/RLBot/RLBot/)
+* [RLBot](/RLBot/RLBot/)
 * [Tensorflow](https://www.tensorflow.org/)
 * [Saltie Stats](http://saltie.tk:5000/)
 * ...
