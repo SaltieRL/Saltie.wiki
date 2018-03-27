@@ -1,6 +1,6 @@
 ## Welcome to the Saltie wiki!
 
-_This documentation might see other changes in the near futur, anyways here is Saltie's Wiki For Ya ;)._
+_This documentation might see other changes in the near future, anyways here is Saltie's Wiki For Ya ;)._
 
 Our purpose is to make an open-source framework to enable the creation of Rocket League bots using machine learning. Feel free to download the repository and test it yourself, but never republish it without permission of the owner! This framework uses the features of RLBot to get its inputs and give its outputs. As there is no consensus as to the best way to train a machine learning bot for Rocket League, multiple avenues are currently being explored.
 
@@ -14,11 +14,11 @@ If you want to train in a reinforcement manner, Saltie's framework provides a go
 
 ### Brief root presentation
 
-There are multiples bot config files stored in root([saltie.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie.cfg), [saltie2.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie2.cfg), [saltieRNN.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltieRNN.cfg), [saltiek.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltiek.cfg), [tutor_bot.cfg](https://github.com/SaltieRL/Saltie/blob/master/tutor_bot.cfg),... ) because depending on which model you want to use there are different sets of parameters you would need to input.(layer numbers, layer size, is_learning, ...). 
+There are multiples bot config files stored in the root folder ([saltie.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie.cfg), [saltie2.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltie2.cfg), [saltieRNN.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltieRNN.cfg), [saltiek.cfg](https://github.com/SaltieRL/Saltie/blob/master/saltiek.cfg), [tutor_bot.cfg](https://github.com/SaltieRL/Saltie/blob/master/tutor_bot.cfg), etc) because depending on which model you want to use there are different sets of parameters you would need to input (layer numbers, layer size, is_learning, etc). 
 
 All the code used by Saltie are stored in the [bot_code folder](https://github.com/SaltieRL/Saltie/tree/master/bot_code).
 
-The [agents folder](https://github.com/SaltieRL/Saltie/tree/master/agents) contains bots you would train copying/record play-troughs.
+The [agents folder](https://github.com/SaltieRL/Saltie/tree/master/agents) contains other non-ML bots that can be used to generate training data.
 
 Everything else is related to [RLBot](https://github.com/RLBot/RLBot), give it a look.
 
