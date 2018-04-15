@@ -8,6 +8,7 @@
 
 * [Diagram](Core_Diagram)
 * [Inputs](Core_Inputs)
+* [Responsibilities](Responsibilities)
 * ...
 
 ### Documentation by Folders
