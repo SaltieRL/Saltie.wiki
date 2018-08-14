@@ -54,7 +54,10 @@ Most of us are using an IDE and starting the project at root level. The trainers
 
 If you encounter any other errors, please have a look at the FAQ wiki page, the error solving page, or join the Discord if it didn't help you out!
 
-# Running Instructions
+
+-----------------------------------------
+
+# Running Instructions (OUT OF DATE)
 
 ### Change your username
 
