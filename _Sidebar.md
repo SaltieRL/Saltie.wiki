@@ -13,9 +13,9 @@
 
 ### Documentation by Folders
 
-* [Conversions folder](Doc_Conversions)
+* [Agents folder](Doc_Agents)
 * [Livedata](Doc_Livedata)
-* [ModelHelpers folder](Doc_ModelHelpers)
+* [ModelHelpers folder](Doc_ModelHolder)
 * [Model folder](Doc_Model)
 * [Trainer folder](Doc_Trainer)
 * [saltie.py](Doc_saltie)
@@ -23,6 +23,8 @@
 ### Links
 
 * [RLBot](/RLBot/RLBot/)
+* [Keras](https://keras.io/)
+* [pyTorch](https://pytorch.org/)
 * [Tensorflow](https://www.tensorflow.org/)
-* [Saltie Stats](http://saltie.tk:5000/)
+* Saltie Stats Down
 * ...
