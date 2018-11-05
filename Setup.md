@@ -6,12 +6,21 @@ _As Saltie includes and uses RLbot it will not work on Mac or Linux (RLBot only 
 ## Everybody
 
 * Install [Python 3](https://www.python.org/downloads/windows/)
+* Install the requirements from the requirements.txt
 
 **The following commands will be executed in cmd (you might need to run it as administrator)**
 ##### `Windows` + `R` => execute `cmd`
 
-
 _To use pip in cmd, ensure you the python directroy has been added to your PATH_
+
+## Instructions for use of the Saltie examples using Pytorch
+
+* Go to [Pytorch install locally](https://pytorch.org/get-started/locally/)
+* Select your preferred package manager and python version
+* Select cuda -> None _(the examples do not use the gpu)_
+* Execute the first suggested command in cmd _(the examples do not use torchvision)_
+
+## Instructions for use of the Saltie examples using Tensorflow
 
 * Install [Tensorflow](https://www.tensorflow.org/install/install_windows) (CPU minimum, GPU recommended):
   * CPU => `pip install tensorflow`
@@ -25,7 +34,7 @@ _To use pip in cmd, ensure you the python directroy has been added to your PATH_
 
 * Install requests: `pip install requests`
 
-## Streamers
+### Streamers
 ###### Optional
 
 You can get cool graphs displaying statistics on bot performance (to make up to your viewers for making them endure you). To display these graphs, you will need pyqtgraph and PyQt5.
@@ -35,7 +44,7 @@ You can get cool graphs displaying statistics on bot performance (to make up to 
 
 Run the fancy graph in a separate window by running `python live_graph.py` from the `livedata` directory. This can be run before or after you run `python runner.py` separately.
 
-## Trainers
+### Trainers
 ###### Optional
 
 If you would like to train your own bot you will need to install tqdm for timing info.
