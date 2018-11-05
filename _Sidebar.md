@@ -15,7 +15,7 @@
 
 * [Agents folder](Doc_Agents)
 * [Livedata](Doc_Livedata)
-* [ModelHelpers folder](Doc_ModelHolder)
+* [Model Holder folder](Doc_ModelHolder)
 * [Model folder](Doc_Model)
 * [Trainer folder](Doc_Trainer)
 * [saltie.py](Doc_saltie)
